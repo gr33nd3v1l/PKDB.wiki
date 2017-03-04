@@ -1,6 +1,10 @@
 <center[Watch live video from gr33nd3v1l on www.twitch.tv](https://www.twitch.tv/gr33nd3v1l?tt_medium=live_embed&tt_content=text_link)
 
-[Pokémon database download (.pk7 files)](https://www.dropbox.com/sh/km70ydva8prtbzo/AACIJGoUtoPh10o9hqKefN0Ca?dl=1)**Giveaway list:** ![Pokémon](http://www.serebii.net/Shiny/SM/003.png)**#003* ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Venusaur (Thickums) @ Leftovers**
+[Pokémon database download (.pk7 files)](https://www.dropbox.com/sh/km70ydva8prtbzo/AACIJGoUtoPh10o9hqKefN0Ca?dl=1)
+
+**Giveaway list:** 
+
+![Pokémon](http://www.serebii.net/Shiny/SM/003.png)**#003* ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Venusaur (Thickums) @ Leftovers**
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 Atk / 4 SpD / 252 Spe Ability: Chlorophyll Level: 100 Shiny: Yes Modest Nature - Giga Drain - Sludge Bomb - Hidden Power [Fire] - Synthesis
 
@@ -12,15 +16,9 @@ EVs: 252 SpA / 4 SpD / 252 Spe Ability: Solar Power Level: 100 Shiny: Yes Modest
 
 EVs: 252 HP / 4 Def / 252 SpA Ability: Rain Dish Level: 100 Shiny: Yes Modest Nature - Water Pulse - Aura Sphere - Ice Beam - Aqua Jet
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/015.png)**#015* ![](http://orig11.deviantart.net/0a5d/f/2013/179/9/3/934597d6d82f73b362fcc21060b9b4da-d4vxecd.gif) Beedrill @ Beedrillite** _(Not attached)_
 
 @ Choice Scarf EVs: 228 Atk / 36 Def / 244 Spe Ability: Swarm Level: 100 Shiny: Yes Jolly Nature - U-turn - Poison Jab - Protect - Drill Run
-
-
-
-
 
 [![Pokémon](http://www.serebii.net/sunmoon/pokemon/059.png)](#)**#059 ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Arcanine (윈디) (M) @ Aguav Berry**
 
@@ -46,7 +44,11 @@ EVs: 112 HP / 200 Atk / 124 SpD / 72 Spe Ability: Lightning Rod Level: 100 Shiny
 
 EVs: 252 Atk / 4 Def / 252 Spe Ability: Skill Link Level: 100 Shiny: Yes Adamant Nature - Shell Smash - Icicle Spear - Rock Blast - Ice Shard
 
-![Pokémon](http://www.serebii.net/Shiny/SM/113.png)**#113* ![](http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif) Chansey @ _Eviolite_** EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Nature - Soft-Boiled - Seismic Toss - Stealth Rock - Aromatherapy ![Pokémon](http://www.serebii.net/Shiny/SM/115.png)**#115* ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Kangaskhan @ Kangaskhanite** _(Not attached)_
+![Pokémon](http://www.serebii.net/Shiny/SM/113.png)**#113* ![](http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif) Chansey @ _Eviolite_** 
+
+EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Nature - Soft-Boiled - Seismic Toss - Stealth Rock - Aromatherapy 
+
+![Pokémon](http://www.serebii.net/Shiny/SM/115.png)**#115* ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Kangaskhan @ Kangaskhanite** _(Not attached)_
 
 @ Life Orb EVs: 252 Atk / 4 SpD / 252 Spe Ability: Scrappy Level: 100 Shiny: Yes Adamant Nature - Power-Up Punch - Double-Edge - Earthquake - Sucker Punch
 
