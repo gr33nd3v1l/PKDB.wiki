@@ -1,16 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-<link href='//fonts.googleapis.com/css?family=Alegreya Sans SC' rel='stylesheet'>
-<style>
-body {
-    font-family: 'Alegreya Sans SC';font-size: 14px;
-}
-</style>
-</head>
-
-<body>
-
 <center>
         <a href="https://www.twitch.tv/gr33nd3v1l?tt_medium=live_embed&tt_content=text_link" style="padding: 2px 0px 4px; width: 345px; font-size: 10px; font-weight: normal; text-decoration: underline; display: block;">Watch live video from gr33nd3v1l on www.twitch.tv</a>
 </center>
