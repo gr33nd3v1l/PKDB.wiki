@@ -50,9 +50,13 @@ EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Na
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/115.png)**#115★ ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Kangaskhan @ Kangaskhanite** _(Not attached)_
 
-@ Life Orb EVs: 252 Atk / 4 SpD / 252 Spe Ability: Scrappy Level: 100 Shiny: Yes Adamant Nature - Power-Up Punch - Double-Edge - Earthquake - Sucker Punch
+@ Life Orb EVs: 252 Atk / 4 SpD / 252 Spe Ability: Scrappy Level: 100 Shiny: Yes Adamant Nature 
+- Power-Up Punch 
+- Double-Edge 
+- Earthquake 
+- Sucker Punch
 
-![Pokémon](http://www.serebii.net/Shiny/SM/130.png)**#128★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Tauros @ Choice Band** _(Not attached)_
+![Pokémon](http://www.serebii.net/Shiny/SM/128.png)**#128★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Tauros @ Choice Band** _(Not attached)_
 
 EVs: 252 Atk / 6 Def / 252 Spe
 Ability: Sheer Force
