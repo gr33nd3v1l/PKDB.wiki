@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href='//fonts.googleapis.com/css?family=Alegreya Sans SC' rel='stylesheet'>
+<style>
+body {
+    font-family: 'Alegreya Sans SC';font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<center>
+        <a href="https://www.twitch.tv/gr33nd3v1l?tt_medium=live_embed&tt_content=text_link" style="padding: 2px 0px 4px; width: 345px; font-size: 10px; font-weight: normal; text-decoration: underline; display: block;">Watch live video from gr33nd3v1l on www.twitch.tv</a>
+</center>
+<h1><span style="font-family: calibri;"><img style="float: right;" src="http://vignette3.wikia.nocookie.net/youtubepoop/images/4/4c/Pokeball.png/revision/latest?cb=20150418234807" alt="" width="250" height="250" /></span></h1>
+<p><a href="https://www.dropbox.com/sh/km70ydva8prtbzo/AACIJGoUtoPh10o9hqKefN0Ca?dl=1" target="_blank">Pokémon database download (.pk7 files)</a></p>
+<h1><strong>Giveaway list:</strong></h1>
+<h1> </h1>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/003.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#003* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Venusaur (Thickums) @ Leftovers</strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 Atk / 4 SpD / 252 Spe Ability: Chlorophyll Level: 100 Shiny: Yes Modest Nature - Giga Drain - Sludge Bomb - Hidden Power [Fire] - Synthesis</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/006.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#006* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Charizard (Bahamut) @ Charizardite Y</strong><span style="color: #ff0000;"><em> (Not attached)<br /></em></span></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Solar Power Level: 100 Shiny: Yes Modest Nature - Fire Blast - Solar Beam - Focus Blast - Roost</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/009.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#009* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Blastoise (Slim Shady) @ Life Orb</strong></h1>
+<div>EVs: 252 HP / 4 Def / 252 SpA Ability: Rain Dish Level: 100 Shiny: Yes Modest Nature - Water Pulse - Aura Sphere - Ice Beam - Aqua Jet</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/015.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#015* <img src="http://orig11.deviantart.net/0a5d/f/2013/179/9/3/934597d6d82f73b362fcc21060b9b4da-d4vxecd.gif" alt="" width="30" height="30" /> Beedrill @ Beedrillite </strong><span style="color: #ff0000;"><em>(Not attached)</em></span></h1>
+<div>@ Choice Scarf EVs: 228 Atk / 36 Def / 244 Spe Ability: Swarm Level: 100 Shiny: Yes Jolly Nature - U-turn - Poison Jab - Protect - Drill Run</div>
+</div>
+</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/059.png" alt="Pok&eacute;mon" width="90" height="90" /></a>
+<h1><strong>#059 <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Arcanine (윈디) (M) @ Aguav Berry</strong></h1>
+<div>EVs: 244 HP / 188 Def / 76 SpD Ability: Intimidate Level: 100 Calm Nature - Flare Blitz - Thunder Fang - Crunch - Extreme Speed</div></li>
+<div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/038-a.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#038* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Ninetales-A (Kitsune) @ Focus Sash</strong></h1>
+<div>EVs: 252 SpA / 252 SpD / 4 Spe Ability: Snow Cloak Level: 100 Shiny: Yes Timid Nature - Blizzard - Aurora Veil - Moonblast - Freeze-Dry</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/062.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#062* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Poliwrath @ Leftovers</strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 Spe
+Ability: Water Absorb
+Level: 100
+Shiny: Yes
+Relaxed Nature
+- Rest
+- Sleep Talk
+- Scald
+- Circle Throw</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/068.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#068* <img src="http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif" alt="" width="30" height="30" /> Machamp @ Assault Vest <em>(OT: RED TID: 20152)</em><br /></strong></h1>
+<div>EVs: 172 HP / 252 Atk / 84 Spe Ability: No Guard Level: 100 Shiny: Yes Adamant Nature - Dynamic Punch - Knock Off - Heavy Slam - Stone Edge - (Can have Fissure on relearn)</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/119.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#119* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Seaking @ Leftovers <br /></strong></h1>
+<div>EVs: 112 HP / 200 Atk / 124 SpD / 72 Spe
+Ability: Lightning Rod
+Level: 100
+Shiny: Yes
+Adamant Nature
+- Waterfall
+- Megahorn
+- Knock Off
+- Facade</div>
+
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/091.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#091* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Cloyster @ Focus Sash <br /></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Skill Link Level: 100 Shiny: Yes Adamant Nature - Shell Smash - Icicle Spear - Rock Blast - Ice Shard</div>
+<p> </p>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/113.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#113* <img src="http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif" alt="" width="30" height="30" /> Chansey @ <em>Eviolite</em></strong></h1>
+<p>EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Nature - Soft-Boiled - Seismic Toss - Stealth Rock - Aromatherapy</p>
+<p> </p>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/115.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#115* <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Kangaskhan @ Kangaskhanite </strong><span style="color: #ff0000;"><em>(Not attached)</em></span></h1>
+<div>@ Life Orb EVs: 252 Atk / 4 SpD / 252 Spe Ability: Scrappy Level: 100 Shiny: Yes Adamant Nature - Power-Up Punch - Double-Edge - Earthquake - Sucker Punch</div>
+<div> </div>
+</div>
+</div>
+<div>
+<div><img style="float: left;" src="http://www.serebii.net/Shiny/SM/130.png" alt="Pokémon" width="90" height="90" />
+<h1><strong>#130* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Gyarados @ Gyaradosite </strong><span style="color: #ff0000;"><em>(Not attached)</em></span></h1>
+<div>@ Lum Berry EVs: 252 Atk / 4 SpD / 252 Spe Ability: Intimidate Level: 100 Shiny: Yes Jolly Nature - Dragon Dance - Waterfall - Crunch - Substitute</div>
+<div> </div>
+<div> </div>
+</div>
+<img style="float: left;" src="http://www.serebii.net/Shiny/SM/132.png" alt="Pokémon" width="90" height="90" />
+<h1><strong>#132* <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Ditto (30IV Toni) @ Destiny Knot<br /></strong></h1>
+<div>IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe EVs: 252 HP / 6 Def / 252 Spe Ability: Limber Level: 99 Shiny: Yes Serious Nature - Transform</div>
+<div> </div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/133.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#133* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Eevee @ Eviolite</strong></h1>
+<div>EVs: 236 HP / 196 Def / 76 SpD Ability: Adaptability Level: 95 Shiny: Yes Adamant Nature - Wish - Return - Protect - Baton Pass</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/196.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#196* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Espeon @ Leftovers</strong></h1>
+<div>EVs: 164 HP / 92 Def / 252 Spe Ability: Magic Bounce Level: 100 Shiny: Yes Timid Nature - Calm Mind - Stored Power - Dazzling Gleam - Morning Sun</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/136.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#136* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Flareon @ Choice Band</strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Adamant Nature - Flare Blitz - Superpower - Quick Attack - Baton Pass</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/471.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#471* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Glaceon @ Choice Specs</strong></h1>
+<div>IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe EVs: 4 Def / 252 SpA / 252 Spe Ability: Ice Body Level: 100 Shiny: Yes Modest Nature - Ice Beam - Hidden Power [Fighting] - Shadow Ball - Baton Pass</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/135.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#135* <img src="http://orig06.deviantart.net/f378/f/2013/179/d/e/de72d3c4ed52a218a86d8744b9418ac1-d4ym47g.gif" alt="" width="30" height="30" /> Jolteon @ Leftovers</strong></h1>
+<div>EVs: 80 HP / 176 SpA / 252 Spe Ability: Volt Absorb Level: 100 Shiny: Yes Timid Nature - Substitute - Baton Pass - Thunderbolt - Wish</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/470.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#470* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" />Leafeon @ Yache Berry</strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Chlorophyll Level: 100 Shiny: Yes Jolly Nature - Swords Dance - Leaf Blade - Knock Off - Return</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/700.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#700* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Sylveon @ Choice Specs</strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 236 HP / 12 Def / 248 SpA / 12 Spe Ability: Pixilate Level: 100 Shiny: Yes Modest Nature - Hyper Voice - Psyshock - Shadow Ball - Hidden Power [Fire]</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/197.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#197* <img src="http://orig01.deviantart.net/1d21/f/2013/179/0/2/02d4c4c332ae91e74d27588a28393060-d4te788.gif" alt="" width="30" height="30" /> Umbreon @ Leftovers</strong></h1>
+<div>EVs: 252 HP / 4 Def / 252 SpD Ability: Synchronize Level: 100 Shiny: Yes Calm Nature - Wish - Protect - Heal Bell - Foul Play</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/134.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#134* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Vaporeon @ Leftovers</strong></h1>
+<div>EVs: 204 HP / 248 Def / 56 SpD Ability: Water Absorb Level: 100 Shiny: Yes Bold Nature - Wish - Scald - Protect - Heal Bell</div>
+<div> </div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/143.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#143* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Snorlax @ Chesto Berry</strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 SpD
+Ability: Gluttony
+Level: 100
+Shiny: Yes
+Sassy Nature
+- Belly Drum
+- Crunch
+- Stockpile
+- Rest</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/144.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#144* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Articuno @ Leftovers</strong></h1>
+<div>EVs: 252 HP / 172 Def / 68 SpA / 16 Spe Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Sheer Cold - Substitute - Roost - Hurricane</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/145.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#145* <img src="http://orig04.deviantart.net/903a/f/2013/179/e/6/e63902f1a4978bae0a501745b54c32db-d4xo1sn.gif" alt="" width="30" height="30" /> Zapdos @ Leftovers</strong></h1>
+<div>EVs: 252 HP / 172 Def / 68 SpA / 16 Spe Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Volt Switch - Roost - Defog - Heat Wave</div>
+<div> </div>
+<h1><img style="float: left;" src="http://www.serebii.net/Shiny/SM/146.png" alt="Pokémon" width="90" height="90" /><strong>#146* <img src="http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif" alt="" width="30" height="30" /> Moltres @ Leftovers<br /></strong></h1>
+<div>EVs: 4 HP / 2 Def / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Heat Wave - Substitute - Fly - Roost</div>
+<div><br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/146.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#146* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Moltres @ Leftovers <em>(OT: <img src="http://i.imgur.com/K1d5NPH.png" alt="" width="129" height="26" /> TID: 03016)</em><br /></strong></h1>
+<div><strong>Ability: Flame Body</strong> Level: 100 Shiny: Yes Bashful Nature - Sky Attack - Heat Wave - Sunny Day - Safeguard</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/149.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#149* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Dragonite @ Electrium Z <span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Multiscale Level: 100 Shiny: Yes Jolly Nature - Dragon Claw - Fire Punch - Thunder Punch - Dragon Dance</div>
+</div>
+</div>
+</div>
+<div>
+<div><br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/150.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#150* </strong><strong><img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Mewtwo @ Life Orb<br /></strong></h1>
+<div>IVs: 30 Atk / 30 Def / 30 SpA [HP Water] EVs: 4 Def / 252 SpA / 252 Spe Ability: Unnerve Level: 100 Shiny: Yes Timid Nature - Aura Sphere - Psystrike - Thunder - Calm Mind</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/150.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#150 </strong><strong><img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Mewtwo @ Mewtwonite X <span style="color: #ff0000;"><em>(Not attached)</em></span><br /></strong></h1>
+<div>EVs: 112 Atk / 144 Def / 252 Spe
+Ability: Pressure
+Level: 100
+Jolly Nature
+- Drain Punch
+- Taunt
+- Earthquake
+- Ice Punch</div>
+</div>
+<div><br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/154.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#154* </strong><strong><img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Meganium (Leafy) @ Life Orb<br /></strong></h1>
+<div>EVs: 252 HP / 4 Def / 252 SpD Ability: Leaf Guard Level: 100 Shiny: Yes Calm Nature - Aromatherapy - Synthesis - Giga Drain - Toxic
+<div> </div>
+<div><br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/157.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#157* </strong><strong><img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Typhlosion (Sanic) @ Choice Specs<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 4 Def / 252 SpA / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Timid Nature - Eruption - Fire Blast - Hidden Power [Grass] - Focus Blast
+<div> </div>
+<div><br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/160.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#160* </strong><strong><img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Feraligatr (Dundee) @ Life Orb<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Sheer Force Level: 100 Shiny: Yes Adamant Nature - Dragon Dance - Waterfall - Crunch - Substitute
+<div> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/175.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#175* </strong><strong><img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Togepi @ Berry Juice<br /></strong></h1>
+<div>EVs: 236 HP / 156 Def / 76 SpD / 36 Spe Ability: Serene Grace Level: 95 Bold Nature - Baton Pass - Nasty Plot - Fire Blast - Dazzling Gleam</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/184.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#184* </strong><strong><img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Azumarill (F) @ Sitrus Berry<br /></strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Huge Power
+Level: 100
+Shiny: Yes
+Jolly Nature
+- Belly Drum
+- Aqua Jet
+- Play Rough
+- Knock Off</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/213.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#213* </strong><strong><img src="http://orig00.deviantart.net/5725/f/2013/179/b/f/bfcf699b0c604473943bd28dbc50bfd7-d4v0g4f.gif" alt="" width="30" height="30" /> Shuckle @ Hard Stone<br /></strong></h1>
+<div>IVs: 0 Spe
+EVs: 252 HP / 160 Def / 94 SpD
+Ability: Sturdy
+Level: 91
+Shiny: Yes
+Jolly Nature
+- Power Split
+- Power Trick
+- Shell Smash
+- Stone Edge</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/229.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#229* </strong><strong><img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Houndoom @ Houndoominite </strong><span style="color: #ff0000;"><em>(Not attached)</em></span></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Timid Nature - Nasty Plot - Dark Pulse - Fire Blast - Destiny Bond</div>
+</div>
+<div> </div>
+<h1><img style="float: left;" src="http://www.serebii.net/Shiny/XY/243.png" alt="Pokémon" width="90" height="90" /><strong>#243* <img src="http://orig11.deviantart.net/ab12/f/2013/179/7/b/7b26de2ae2a90862cda5c1140d896966-d4zcx2h.gif" alt="" width="30" height="30" /> Raikou @ Assault Vest<br /></strong></h1>
+IVs: 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Thunderbolt - Hidden Power [Ice] - Shadow Ball - Volt Switch</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/244.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#244* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Entei @ Level Ball<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe
+Ability: Pressure
+Level: 100
+Shiny: Yes
+Adamant Nature
+- Flare Blitz
+- Howl
+- Extreme Speed
+- Crush Claw</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/244.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#244* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Entei @ Choice Band<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 252 Atk / 4 Def / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Adamant Nature - Hidden Power [Grass] - Stone Edge - Extrasensory - Sacred Fire</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/245.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#245* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Suicune @ Leftovers<br /></strong></h1>
+<div>IVs: 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Thunderbolt - Hidden Power [Ice] - Shadow Ball - Volt Switch</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/248.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#248* <img src="http://orig00.deviantart.net/5725/f/2013/179/b/f/bfcf699b0c604473943bd28dbc50bfd7-d4v0g4f.gif" alt="" width="30" height="30" /> Tyranitar @ Choice Band<br /></strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe Ability: Sand Stream Level: 100 Shiny: Yes Adamant Nature - Foul Play - Rock Slide - Pursuit - Stealth Rock</div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/249.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#249* <img src="http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif" alt="" width="30" height="30" /> Lugia @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 120 Def / 136 Spe Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Roost - Whirlwind - Toxic - Reflect</div>
+<div> </div>
+</div>
+</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/250.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#250* <img src="http://orig04.deviantart.net/903a/f/2013/179/e/6/e63902f1a4978bae0a501745b54c32db-d4xo1sn.gif" alt="" width="30" height="30" /> Ho-Oh @ Life Orb<br /></strong></h1>
+<div>Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Sky Attack - Calm Mind - Recover - Sacred Fire</div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/254.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#254* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Sceptile (MISTAKE) @ Life Orb</strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 SpA / 4 SpD / 252 Spe Ability: Unburden Level: 100 Shiny: Yes Timid Nature - Giga Drain - Leaf Storm - Dragon Pulse - Hidden Power [Fire]</div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/257.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#257* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Blaziken (ChikenNugget) @ Focus Sash<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 252 Atk / 4 SpD / 252 Spe Ability: Speed Boost Level: 100 Shiny: Yes Adamant Nature - Blaze Kick - Hone Claws - High Jump Kick - Stone Edge</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/260.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#260* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Swampert (John Cena) @ Life Orb<br /></strong></h1>
+<div>IVs: 30 Atk / 30 Def EVs: 252 HP / 252 Atk Ability: Damp Level: 100 Shiny: Yes Adamant Nature - Ice Punch - Earthquake - Waterfall - Sludge</div>
+<div>
+<div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/286.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#286* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Breloom @ Life Orb<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Technician Level: 100 Shiny: Yes Adamant Nature - Swords Dance - Mach Punch - Bullet Seed - Stone Edge</div>
+</div>
+</div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/292.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#292* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Shedinja (Death) @ Focus Sash<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Wonder Guard Level: 99 Shiny: Yes Lonely Nature - Baton Pass - Protect - Shadow Sneak - Mimic - (Will-O-Wisp relearn)</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/302.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#302* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Sableye (Maple) @ Sablenite <span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 SpD Ability: Prankster Level: 100 Shiny: Yes Bold Nature - Will-O-Wisp - Recover - Calm Mind - Snarl</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/303.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#303* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Mawile @ Mawilite <span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>@ Metal Coat EVs: 252 HP / 252 Atk / 4 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature - Play Rough - Sucker Punch - Swords Dance - Knock Off</div>
+</div>
+</div>
+</div>
+</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/350.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#350 <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Milotic (F) @ Adrenaline Orb</strong></h1>
+<div>EVs: 252 HP / 76 Def / 172 SpA / 4 SpD / 4 Spe
+Ability: Competitive
+Level: 100
+Shiny: Yes
+Calm Nature
+- Scald
+- Ice Beam
+- Recover
+- Protect</div>
+</div>
+</div>
+<div> </div>
+</div>
+</div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/373.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#373* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Salamence @ Salamencite <span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>EVs: 44 HP / 252 Atk / 212 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature - Double-Edge - Dragon Dance - Roost - Earthquake</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/376.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#376* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Metagross @ Metagrossite<span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>@ Salac Berry EVs: 252 Atk / 4 Def / 252 Spe Ability: Clear Body Level: 100 Shiny: Yes Jolly Nature - Ice Punch - Thunder Punch - Stealth Rock - Bullet Punch</div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/377.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#377* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Regirock @ Leftovers<br /></strong></h1>
+<div>Ability: Clear Body Level: 100 Shiny: Yes Impish Nature - Stealth Rock - Stone Edge - Thunder Wave - Earthquake</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/378.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#378* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Regice @ Life Orb<br /></strong></h1>
+<div>Ability: Clear Body Level: 100 Shiny: Yes Modest Nature - Rock Polish - Ice Beam - Thunderbolt - Focus Blast</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/379.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#379* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Registeel @ Leftovers<br /></strong></h1>
+<div>Ability: Clear Body Level: 100 Shiny: Yes Calm Nature - Seismic Toss - Toxic - Stealth Rock - Protect</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/380.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#380* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Latias @ Soul Dew<br /></strong></h1>
+<div>IVs: 0 Atk Ability: Levitate Level: 100 Shiny: Yes Timid Nature - Draco Meteor - Psyshock - Recover - Healing Wish</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/381.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#381* <img src="http://orig02.deviantart.net/4476/f/2013/179/3/c/3c1dd7091d7999bffda76619bab157d5-d4w1dip.gif" alt="" width="30" height="30" /> Latios @ Life Orb<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 SpA / 4 SpD / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Timid Nature - Draco Meteor - Psychic - Hidden Power [Fire] - Defog</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/382.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#382* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Kyogre @ Blue Orb <span style="color: #ff0000;"><em>(Not attached)</em></span><br /></strong></h1>
+<div>EVs: 180 HP / 252 SpA / 76 Spe Ability: Drizzle Level: 100 Shiny: Yes Modest Nature - Hydro Pump - Calm Mind - Ice Beam - Thunder - (Origin Pulse relearn)</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/383.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#383* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Groudon @ Red Orb <span style="color: #ff0000;"><em>(Not attached)</em></span><br /></strong></h1>
+<div>EVs: 160 Atk / 152 SpD / 196 Spe Ability: Drought Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Swords Dance - Solar Beam - Stone Edge - (Precipice Blades relearn)</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/384.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#384* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Rayquaza @ Life Orb<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpA / 252 Spe Ability: Air Lock Level: 100 Shiny: Yes Naive Nature - Dragon Ascent - Draco Meteor - Extreme Speed - Earthquake</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/389.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#389* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Torterra (Chukwa) @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/392.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#392* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Infernape (Pansear) @ Life Orb<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Iron Fist Level: 100 Shiny: Yes Jolly Nature - Close Combat - U-turn - Flare Blitz - Thunder Punch</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/395.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#395* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Empoleon (Happy Feet) @ Leftovers<br /></strong></h1>
+<div>IVs: 30 Atk / 30 Def EVs: 92 HP / 252 Def / 160 SpD Ability: Defiant Level: 100 Shiny: Yes Calm Nature - Scald - Stealth Rock - Ice Beam - Drill Peck</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/405.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#405* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Luxray @ Choice Band<br /></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature - Wild Charge - Ice Fang - Superpower - Volt Switch</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/407.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#407* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Roserade @ Focus sash<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 12 HP / 248 SpA / 248 Spe Ability: Technician Level: 100 Shiny: Yes Modest Nature - Sludge Bomb - Giga Drain - Extrasensory - Hidden Power [Fire]</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/416.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#416* <img src="http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif" alt="" width="30" height="30" /> Vespiquen @ Life Orb<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Tailwind - Air Slash - Destiny Bond - Bug Buzz</div>
+</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/423-e.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#423* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Gastrodon-East @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 244 Def / 12 Spe Ability: Storm Drain Level: 100 Shiny: Yes Bold Nature - Earthquake - Infestation - Recover - Toxic</div>
+</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/467.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#467* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Magmortar @ Assault Vest<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 64 HP / 252 SpA / 192 SpeAbility: Vital Spirit Level: 100 Shiny: Yes Modest Nature - Fire Blast - Thunderbolt - Hidden Power [Grass] - Flame Charge</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/485.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#485* <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Heatran @ Life Orb<br /></strong></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Timid Nature - Magma Storm - Earth Power - Solar Beam - Stealth Rock</div>
+<div> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/486.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#486* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Regigigas @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 252 Atk / 4 Def Ability: Slow Start Level: 100 Shiny: Yes Adamant Nature - Return - Drain Punch - Thunder Wave - Substitute</div>
+<div> </div>
+<div><img style="float: left;" src="http://www.serebii.net/Shiny/SM/480.png" alt="Pokémon" width="90" height="90" />
+<h1><strong>#480* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Uxie @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 20 Def / 236 Spe Ability: Levitate Level: 100 Shiny: Yes Bold Nature - Stealth Rock - U-turn - Psyshock - Yawn</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/481.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#481* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Mesprit @ Choice Specs<br /></strong></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Modest Nature - Psychic - Ice Beam - Signal Beam - Healing Wish</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/482.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#482* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Azelf @ Focus Sash<br /></strong></h1>
+<div>EVs: 252 HP / 4 Atk / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Jolly Nature - Giga Impact - Skill Swap - Taunt - Explosion</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/483.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#483* <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Dialga @ Leftovers<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 SpD Ability: Pressure Level: 100 Shiny: Yes Calm Nature - Roar - Thunder Wave - Stealth Rock - Draco Meteor</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/484.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#484* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Palkia @ Assault Vest<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Hydro Pump - Thunder - Fire Blast - Spacial Rend</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/487.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#487* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Giratina @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 SpD Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Shadow Force - Earth Power - Rest - Sleep Talk</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/488.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#488* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Cresselia @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 SpD Ability: Levitate Level: 100 Shiny: Yes Bold Nature - Ice Beam - Lunar Dance - Moonlight - Trick Room</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/488.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#488* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Cresselia (F) @ Mental Herb</strong></h1>
+<div>EVs: 252 HP / 252 Def / 4 SpD
+Ability: Levitate
+Level: 100
+Shiny: Yes
+Relaxed Nature
+- Psychic
+- Trick Room
+- Ice Beam
+- Helping Hand</div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/497.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#497* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Serperior (Slither.io) @ Leftovers<br /></strong></h1>
+<div>IVs: 30 Atk / 30 Def EVs: 56 HP / 200 SpA / 252 Spe Ability: Contrary Level: 100 Shiny: Yes Timid Nature - Leaf Storm - Hidden Power [Ice] - Giga Drain - Knock Off</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/500.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#500* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Emboar (Snort) @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/503.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#503* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Samurott (Poseidon) @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/526.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#526* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Gigalith @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 252 Atk / 4 Def Ability: Sturdy Level: 100 Shiny: Yes Adamant Nature - Stealth Rock - Stone Edge - Superpower - Toxic</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/530.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#530* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Excadrill @ Life Orb<br /></strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe Ability: Sand Rush Level: 100 Shiny: Yes Jolly Nature - Earthquake - Rapid Spin - Iron Head - Stealth Rock</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/531.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#531* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Audino @ Leftovers<br /></strong></h1>
+<div>EVs: 252 Atk / 6 HP / 252 Spe
+Ability: Regenerator
+Level: 100
+Shiny: Yes
+Bold Nature
+- Trick Room
+- Flamethrower
+- Safeguard
+- Entrainment</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/573.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#573* <img src="http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif" alt="" width="30" height="30" /> Cinccino @ King’s Rock<br /></strong></h1>
+<div>EVs: 6 HP / 252 Atk / 252 SpD
+Ability: Skill Link
+Level: 100
+Shiny: Yes
+Jolly Nature
+- Tail Slap
+- Bullet Seed
+- Rock Blast
+- Protect</div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/591.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#591* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Amoonguss @ Black Sludge<br /></strong></h1>
+<div>EVs: 200 HP / 108 Def / 200 SpD Ability: Effect Spore Level: 100 Shiny: Yes Bold Nature - Toxic - Sludge Bomb - Giga Drain - Spore</div>
+</div>
+</div>
+<div> </div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/615.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#615* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Cryogonal @ Leftovers<br /></strong></h1>
+<div>IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe EVs: 4 Def / 252 SpA / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Timid Nature - Freeze-Dry - Rapid Spin - Recover - Hidden Power [Fighting]</div>
+</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/632.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#632* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Durant (F) @ Life Orb</strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe
+Ability: Hustle
+Level: 100
+Shiny: Yes
+Jolly Nature
+- Iron Head
+- X-Scissor
+- Rock Slide
+- Superpower</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/635.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#635* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Hydreigon (F) @ Choice Specs</strong></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe
+Ability: Levitate
+Level: 100
+Shiny: Yes
+Timid Nature
+- Dark Pulse
+- Draco Meteor
+- Flash Cannon
+- Fire Blast</div>
+</div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/637.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#638* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Volcarona @ Focus Sash</strong></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flame Body Level: 100 Shiny: Yes Timid Nature - Quiver Dance - Fiery Dance - Bug Buzz - Giga Drain</div>
+</div>
+<br />
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/638.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#638* <img src="http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif" alt="" width="30" height="30" /> Cobalion @ Shuca Berry</strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe Ability: Justified Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Close Combat - Volt Switch - Taunt</div>
+<div> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/639.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#639* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Terrakion @ Assault Vest</strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Justified Level: 100 Shiny: Yes Jolly Nature - Rock Slide - Close Combat - Stone Edge - Quick Attack</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/640.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#640* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Virizion @ Lum Berry<br /></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Justified Level: 100 Shiny: Yes Jolly Nature - Swords Dance - Close Combat - Leaf Blade - Stone Edge</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/646.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#646* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Kyurem @ Choice Specs<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 SpA / 4 SpD / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Ice Beam - Earth Power - Draco Meteor - Hidden Power [Fire]</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/643.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#643* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Reshiram @ Flame Plate<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 Spe Ability: Turboblaze Level: 100 Shiny: Yes Timid Nature - Blue Flare - Draco Meteor - Tailwind - Roost</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/644.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#644* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Zekrom @ Shuca Berry<br /></strong></h1>
+<div>EVs: 136 HP / 252 Atk / 4 SpD / 116 Spe Ability: Teravolt Level: 100 Shiny: Yes Adamant Nature - Hone Claws - Bolt Strike - Dragon Claw - Substitute</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/645.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#645* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Landorus @ Life Orb<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 Spe Ability: Sheer Force Level: 100 Shiny: Yes Naive Nature - Earth Power - Knock Off - Rock Slide - Sludge Wave</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/642.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#642* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Thundurus @ Leftovers<br /></strong></h1>
+<div>IVs: 30 Atk / 30 Def EVs: 252 SpA / 4 SpD / 252 Spe Ability: Prankster Level: 100 Shiny: Yes Timid Nature - Nasty Plot - Thunderbolt - Hidden Power [Ice] - Focus Blast</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/641.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#641* <img src="http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif" alt="" width="30" height="30" /> Tornadus @ Life Orsb<br /></strong></h1>
+<div>EVs: 252 SpA / 4 SpD / 252 Spe Ability: Prankster Level: 100 Shiny: Yes Timid Nature - Hurricane - Heat Wave - Focus Blast - Taunt</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/681.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#681* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Aegislash @ Weakness Policy<br /></strong></h1>
+<div>IVs: 0 Spe EVs: 252 HP / 252 SpA Ability: Stance Change Level: 100 Shiny: Yes Quiet Nature - Shadow Sneak - King&rsquo;s Shield - Shadow Ball - Sacred Sword</div>
+<div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/652.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#652* <img src="http://orig11.deviantart.net/ab12/f/2013/179/7/b/7b26de2ae2a90862cda5c1140d896966-d4zcx2h.gif" alt="" width="30" height="30" /> Chesnaught (Spike) @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed</div>
+<div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/655.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#655* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Delphox (Furry Love) @ Leftovers<br /></strong></h1>
+<div>EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed</div>
+<div>
+<div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/658.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#658* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Greninja (Slick) @ Focus Sash<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+Ability: Protean
+Level: 100
+Shiny: Yes
+Jolly Nature
+- Toxic Spikes
+- Spikes
+- Taunt
+- Shadow Sneak</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/658.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#658* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Greninja (Hypnotoad) @ Life Orb<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe
+EVs: 4 Atk / 252 SpA / 252 Spe
+Ability: Protean
+Level: 100
+Shiny: Yes
+Naive Nature
+- Ice Beam
+- Gunk Shot
+- Extrasensory
+- Hidden Power [Fire]</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/663.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#658* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Talonflame @ Leftovers<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Gale Wings Level: 100 Shiny: Yes Adamant Nature - Acrobatics - Swords Dance - Roost - Will-O-Wisp</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/701.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#701* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Hawlucha @ Sitrus Berry<br /></strong></h1>
+<div>EVs: 12 HP / 244 Atk / 252 Spe Ability: Unburden Level: 100 Shiny: Yes Jolly Nature - Substitute - Swords Dance - Acrobatics - High Jump Kick</div>
+
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/707.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#707* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Klefki (F) @ Leftovers</strong></h1>
+<div>EVs: 252 HP / 4 Atk / 252 SpD
+Ability: Prankster
+Level: 100
+Shiny: Yes
+Careful Nature
+- Spikes
+- Thunder Wave
+- Toxic
+- Play Rough</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/XY/713.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#713* <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Aval ugg @ Leftovers<br /></strong></h1>
+<div>EVs: 248 HP / 8 Def / 252 SpD Ability: Sturdy Level: 100 Shiny: Yes Careful Nature - Rapid Spin - Recover - Avalanche - Earthquake</div>
+<div> </div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/716.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#716* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Xerneas @ Power Herb<br /></strong></h1>
+<div>EVs: 240 HP / 184 SpA / 84 Spe Ability: Fairy Aura Level: 100 Shiny: Yes Modest Nature - Geomancy - Moonblast - Aromatherapy - Focus Blast</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/717.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#717* <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Yveltal @ Life Orb<br /></strong></h1>
+<div>EVs: 4 Atk / 252 SpA / 252 Spe Ability: Dark Aura Level: 100 Shiny: Yes Rash Nature - Oblivion Wing - Sucker Punch - Dark Pulse - Knock Off</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/718.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#718 <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Zygarde @ Life Orb (OT: 89:, TID: 11125)<br /></strong></h1>
+<div>EVs: 6 HP / 252 Atk / 252 Spe Ability: Aura Break Level: 100 Adamant Nature - Land&rsquo;s Wrath - Extreme Speed - Glare - Outrage</div>
+<div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/724.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#724* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Decidueye (Emowl) @ Leftovers<br /></strong></h1>
+<div>IVs: 8 Spe EVs: 252 HP / 244 Def / 12 SpD Ability: Overgrow Level: 100 Shiny: Yes Relaxed Nature - Roost - Substitute - Swords Dance - Baton Pass</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/727.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#727* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Incineroar (Fat Cat) @ Expert Belt<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 88 HP / 252 Atk / 168 Spe Ability: Blaze Level: 100 Shiny: Yes Adamant Nature - Flare Blitz - U-turn - Darkest Lariat - Cross Chop</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/730.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#730* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Primarina (ClownFiesta) @ Choice Specs<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA / 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Torrent Level: 100 Shiny: Yes Timid Nature - Hydro Pump - Moonblast - Psychic - Energy Ball</div>
+<div>
+<div> </div>
+<div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/745-m.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#745* <img src="http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif" alt="" width="30" height="30" /> Lycanroc-M (Team Edward) @ Rockium Z <span style="color: #ff0000;"><em>(Not attached)</em></span></strong></h1>
+<div>@ Lucky Egg EVs: 252 HP / 252 Atk Ability: No Guard Level: 100 Shiny: Yes Adamant Nature - Stone Edge - Brick Break - Swords Dance - Rock Polish</div>
+</div>
+</div>
+<a href="#"><img style="float: left;" src="http://www.serebii.net/Shiny/SM/748.png" alt="Pokémon" width="90" height="90" /></a>
+<h1><strong>#748* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Toxapex (F) @ Black Sludge</strong></h1>
+<div>EVs: 252 HP / 232 Def / 24 SpD
+Ability: Regenerator
+Level: 100
+Shiny: Yes
+Bold Nature
+- Scald
+- Recover
+- Toxic
+- Haze</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/758.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#758* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Salazzle (Mia Khalifa) @ Black Sludge<br /></strong></h1>
+<div>IVs: 30 Atk / 30 SpA EVs: 252 SpA / 4 SpD / 252 Spe Ability: Corrosion Level: 100 Shiny: Yes Timid Nature - Substitute - Disable - Toxic - Flamethrower</div>
+<div> </div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/768.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#768* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Golisopod (Predator) @ Assault Vest<br /></strong></h1>
+<div>EVs: 252 HP / 252 Atk Ability: Emergency Exit Level: 100 Shiny: Yes Adamant Nature - First Impression - Liquidation - Leech Life - Aqua Jet</div>
+<div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/Shiny/SM/773.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#773* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Silvally @ Ground Memory<br /></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: RKS System Level: 100 Shiny: Yes Careful Nature - Multi-Attack - Ice Beam - Parting Shot - Thunder Wave</div>
+<div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/774-r.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#774* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Minior JPN @ Focus Sash<br /></strong></h1>
+<div>EVs: 252 Atk / 4 Def / 252 Spe Ability: Shields Down Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Stone Edge - Explosion - U-turn</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/776.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#776* <img src="http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif" alt="" width="30" height="30" /> Turtonator (F) @ Choice Specs<br /></strong></h1>
+<div>IVs: 0 Atk
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Shell Armor
+Level: 100
+Shiny: Yes
+Modest Nature
+- Overheat
+- Focus Blast
+- Flash Cannon
+- Stone Edge</div>
+</div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/778.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#778* <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Mimikyu @ Focus Sash<br /></strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe Ability: Disguise Level: 100 Shiny: Yes Jolly Nature - Swords Dance - Play Rough - Shadow Sneak - Shadow Claw</div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/780.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#780* <img src="http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif" alt="" width="30" height="30" /> Drampa @ Life Orb<br /></strong></h1>
+<div>EVs: 252 HP / 4 Def / 252 SpA
+Ability: Berserk
+Level: 100
+Shiny: Yes
+Modest Nature
+- Dragon Pulse
+- Hurricane
+- Thunder
+- Roost</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/785.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#785 <img src="http://orig02.deviantart.net/4476/f/2013/179/3/c/3c1dd7091d7999bffda76619bab157d5-d4w1dip.gif" alt="" width="30" height="30" /> Tapu Koko @ Gold Bottle Cap<br /></strong></h1>
+<div>EVs: 4 Def / 252 SpA / 252 Spe Ability: Electric Surge Level: 100 Timid Nature - Nature&rsquo;s Madness - Discharge - Agility - Electro Ball</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/786.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#786 <img src="http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif" alt="" width="30" height="30" /> Tapu Lele @ Leftovers<br /></strong></h1>
+<div>IVs: 0 Atk EVs: 124 HP / 132 Def / 252 SpA Ability: Psychic Surge Level: 100 Modest Nature - Psyshock - Shadow Ball - Calm Mind - Moonblast</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/787.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#787 <img src="http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif" alt="" width="30" height="30" /> Tapu Bulu @ Leftovers<br /></strong></h1>
+<div>EVs: 124 HP / 132 Def / 252 SpA Ability: Grassy Surge Level: 100 Adamant Nature - Megahorn - Zen Headbutt - Skull Bash</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/788.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#788 <img src="http://orig01.deviantart.net/ce17/f/2013/179/b/6/b65d54413d33b535ac6282a3d5265889-d4vy6sr.gif" alt="" width="30" height="30" /> Tapu Fini @ Gold Bottle Cap<br /></strong></h1>
+<div>IVs: 0 Atk EVs: 12 HP / 4 Def / 252 SpA / 240 Spe Ability: Misty Surge Level: 100 Modest Nature - Moonblast - Surf - Ice Beam - Grass Knot</div>
+<div> </div>
+</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/793.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#793 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Nihilego @ Life Orb<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 Spe Ability: Beast Boost Level: 100 Timid Nature - Power Gem - Sludge Wave - Grass Knot - Toxic Spikes</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/794.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#794 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Buzzwole @ Choice Scarf<br /></strong></h1>
+<div>EVs: 4 HP / 252 Atk / 252 Spe Ability: Beast Boost Level: 100 Jolly Nature - Leech Life - Superpower - Ice Punch - Poison Jab</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/795.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#795 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Pheromosa @ Focus Sash</strong></h1>
+<div>IVs: 30 SpD EVs: 4 Def / 252 SpA / 252 Spe Ability: Beast Boost Level: 100 Modest Nature - Quiver Dance - Bug Buzz - Focus Blast - Poison Jab</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/796.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#796 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Xurkitree @ Choice Scarf<br /></strong></h1>
+<div>EVs: 4 HP / 252 SpA / 252 Spe Ability: Beast Boost Level: 100 Timid Nature - Thunder - Signal Beam - Volt Switch - Energy Ball</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/797.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#797 <img src="http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif" alt="" width="30" height="30" /> Celesteela @ Leftovers </strong><span style="color: #ff0000;"><em>(cherishball is on moon needs fixing)</em></span><strong><br /></strong></h1>
+<div>IVs: 0 Spe EVs: 252 HP / 252 SpA / 4 SpD Ability: Beast Boost Level: 100 Timid Nature - Flash Cannon - Air Slash - Giga Drain - Protect</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/798.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#798 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Kartana @ Focus Sash<br /></strong></h1>
+<div>EVs: 252 Atk / 4 SpD / 252 Spe Ability: Beast Boost Level: 100 Jolly Nature - Sacred Sword - Smart Strike - X-Scissor - Laser Focus</div>
+<div> </div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/799.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#799 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Guzzlord @ Leftovers<br /></strong></h1>
+<div>IVs: 0 Spe EVs: 252 HP / 8 Atk / 124 Def / 124 SpD Ability: Beast Boost Level: 100 Impish Nature - Stockpile - Protect - Wide Guard - Brutal Swing</div>
+<div> </div>
+<div>
+<p><img style="float: left;" src="http://www.serebii.net/sunmoon/pokemon/800.png" alt="Pokémon" width="90" height="90" /></p>
+<h1><strong>#800 <img src="http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif" alt="" width="30" height="30" /> Necrozma @ Life Orb<br /></strong></h1>
+<div>EVs: 16 Atk / 252 SpA / 240 Spe Ability: Prism Armor Level: 100 Naive Nature - Stealth Rock - Psychic - X-Scissor - Earthquake</div>
+<div> </div>
+</div>
+</div>
+</div>
+<p>The online <a href="https://html-cleaner.com/" rel="nofollow">HTML, CSS and JavaScript cleaners</a> will take care of your dirty markup. They are all free online tools.</p>
+<p><a href="https://html-online.com/editor/">Linked</a></p>
+<p>Keep in mind .pk7 files are always subject to change, as are active distributions. They may not be same to the ones listed here, as some last-minute or on-the-fly changes may always occur</p>
+</div>
+</div>
+</div>
