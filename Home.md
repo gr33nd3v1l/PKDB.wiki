@@ -1,4 +1,4 @@
-<center[Watch live video from gr33nd3v1l on www.twitch.tv](https://www.twitch.tv/gr33nd3v1l?tt_medium=live_embed&tt_content=text_link)
+[Watch live video from gr33nd3v1l on www.twitch.tv](https://www.twitch.tv/gr33nd3v1l?tt_medium=live_embed&tt_content=text_link)
 
 [Pokémon database download (.pk7 files)](https://www.dropbox.com/sh/km70ydva8prtbzo/AACIJGoUtoPh10o9hqKefN0Ca?dl=1)
 
