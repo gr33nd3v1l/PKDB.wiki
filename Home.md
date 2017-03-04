@@ -56,7 +56,7 @@ EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Na
 - Earthquake 
 - Sucker Punch
 
-![Pokémon](http://www.serebii.net/Shiny/SM/128.png)**#128★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Tauros @ Choice Band** _(Not attached)_
+![Pokémon](http://www.serebii.net/Shiny/SM/128.png)**#128★ ![](https://camo.githubusercontent.com/5ae5dcaa5da1baeee18791a6998319cf38c36443/687474703a2f2f6f72696730362e64657669616e746172742e6e65742f663965332f662f323031322f3134322f662f312f667265655f647265616d5f62616c6c5f69636f6e5f62795f737567617269736c69666532382d64353071326b612e676966) Tauros @ Choice Band** _(Not attached)_
 
 EVs: 252 Atk / 6 Def / 252 Spe
 Ability: Sheer Force
