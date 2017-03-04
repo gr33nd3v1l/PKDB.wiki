@@ -52,11 +52,17 @@ EVs: 4 HP / 252 Def / 252 SpD Ability: Natural Cure Level: 95 Shiny: Yes Bold Na
 
 @ Life Orb EVs: 252 Atk / 4 SpD / 252 Spe Ability: Scrappy Level: 100 Shiny: Yes Adamant Nature - Power-Up Punch - Double-Edge - Earthquake - Sucker Punch
 
+![Pokémon](http://www.serebii.net/Shiny/SM/130.png)**#128★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Tauros @ Choice Band** _(Not attached)_
 
-
-
-
-
+EVs: 252 Atk / 6 Def / 252 Spe
+Ability: Sheer Force
+Level: 100
+Shiny: Yes
+Jolly Nature
+- Rock Climb
+- Earthquake
+- Retaliate
+- Iron Tail
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/130.png)**#130★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Gyarados @ Gyaradosite** _(Not attached)_
 
