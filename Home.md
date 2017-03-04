@@ -124,7 +124,7 @@ EVs: 252 HP / 172 Def / 68 SpA / 16 Spe Ability: Pressure Level: 100 Shiny: Yes 
 
 EVs: 252 HP / 172 Def / 68 SpA / 16 Spe Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Volt Switch - Roost - Defog - Heat Wave
 
-# ![Pokémon](http://www.serebii.net/Shiny/SM/146.png)**#146★ ![](http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif) Moltres @ Leftovers**
+![Pokémon](http://www.serebii.net/Shiny/SM/146.png)**#146★ ![](http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif) Moltres @ Leftovers**
 
 EVs: 4 HP / 2 Def / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Heat Wave - Substitute - Fly - Roost
 
@@ -132,33 +132,17 @@ EVs: 4 HP / 2 Def / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Ti
 
 **Ability: Flame Body** Level: 100 Shiny: Yes Bashful Nature - Sky Attack - Heat Wave - Sunny Day - Safeguard
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/149.png)**#149★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Dragonite @ Electrium Z _(Not attached)_**
 
 EVs: 252 Atk / 4 Def / 252 Spe Ability: Multiscale Level: 100 Shiny: Yes Jolly Nature - Dragon Claw - Fire Punch - Thunder Punch - Dragon Dance
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/150.png)**#150*****![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Mewtwo @ Life Orb**
 
 IVs: 30 Atk / 30 Def / 30 SpA [HP Water] EVs: 4 Def / 252 SpA / 252 Spe Ability: Unnerve Level: 100 Shiny: Yes Timid Nature - Aura Sphere - Psystrike - Thunder - Calm Mind
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/150.png)**#150****![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Mewtwo @ Mewtwonite X _(Not attached)_**
 
 EVs: 112 Atk / 144 Def / 252 Spe Ability: Pressure Level: 100 Jolly Nature - Drain Punch - Taunt - Earthquake - Ice Punch
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/154.png)**#154*****![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Meganium (Leafy) @ Life Orb**
 
@@ -171,14 +155,6 @@ IVs: 30 Atk / 30 SpA EVs: 4 Def / 252 SpA / 252 Spe Ability: Flash Fire Level: 1
 ![Pokémon](http://www.serebii.net/Shiny/XY/160.png)**#160*****![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Feraligatr (Dundee) @ Life Orb**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Sheer Force Level: 100 Shiny: Yes Adamant Nature - Dragon Dance - Waterfall - Crunch - Substitute
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/175.png)**#175*****![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Togepi @ Berry Juice**
 
@@ -196,9 +172,7 @@ IVs: 0 Spe EVs: 252 HP / 160 Def / 94 SpD Ability: Sturdy Level: 91 Shiny: Yes J
 
 EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Timid Nature - Nasty Plot - Dark Pulse - Fire Blast - Destiny Bond
 
-
-
-# ![Pokémon](http://www.serebii.net/Shiny/XY/243.png)**#243★ ![](http://orig11.deviantart.net/ab12/f/2013/179/7/b/7b26de2ae2a90862cda5c1140d896966-d4zcx2h.gif) Raikou @ Assault Vest** IVs: 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Thunderbolt - Hidden Power [Ice] - Shadow Ball - Volt Switch
+![Pokémon](http://www.serebii.net/Shiny/XY/243.png)**#243★ ![](http://orig11.deviantart.net/ab12/f/2013/179/7/b/7b26de2ae2a90862cda5c1140d896966-d4zcx2h.gif) Raikou @ Assault Vest** IVs: 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Thunderbolt - Hidden Power [Ice] - Shadow Ball - Volt Switch
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/244.png)**#244★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Entei @ Level Ball**
 
@@ -216,101 +190,45 @@ IVs: 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Ye
 
 EVs: 4 HP / 252 Atk / 252 Spe Ability: Sand Stream Level: 100 Shiny: Yes Adamant Nature - Foul Play - Rock Slide - Pursuit - Stealth Rock
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/249.png)**#249★ ![](http://orig01.deviantart.net/c1bf/f/2013/179/a/a/aaf1dca7d12e99ae07df827503999ac1-d4xg113.gif) Lugia @ Leftovers**
 
 EVs: 252 HP / 120 Def / 136 Spe Ability: Pressure Level: 100 Shiny: Yes Bold Nature - Roost - Whirlwind - Toxic - Reflect
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/250.png)**#250★ ![](http://orig04.deviantart.net/903a/f/2013/179/e/6/e63902f1a4978bae0a501745b54c32db-d4xo1sn.gif) Ho-Oh @ Life Orb**
 
 Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Sky Attack - Calm Mind - Recover - Sacred Fire
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/254.png)**#254★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Sceptile (MISTAKE) @ Life Orb**
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 SpA / 4 SpD / 252 Spe Ability: Unburden Level: 100 Shiny: Yes Timid Nature - Giga Drain - Leaf Storm - Dragon Pulse - Hidden Power [Fire]
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/257.png)**#257★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Blaziken (ChikenNugget) @ Focus Sash**
 
 IVs: 30 Atk / 30 SpA EVs: 252 Atk / 4 SpD / 252 Spe Ability: Speed Boost Level: 100 Shiny: Yes Adamant Nature - Blaze Kick - Hone Claws - High Jump Kick - Stone Edge
 
-
-
-
-
-
-
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/260.png)**#260★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Swampert (John Cena) @ Life Orb**
 
 IVs: 30 Atk / 30 Def EVs: 252 HP / 252 Atk Ability: Damp Level: 100 Shiny: Yes Adamant Nature - Ice Punch - Earthquake - Waterfall - Sludge
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/286.png)**#286★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Breloom @ Life Orb**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Technician Level: 100 Shiny: Yes Adamant Nature - Swords Dance - Mach Punch - Bullet Seed - Stone Edge
 
-
-
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/292.png)**#292★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Shedinja (Death) @ Focus Sash**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Wonder Guard Level: 99 Shiny: Yes Lonely Nature - Baton Pass - Protect - Shadow Sneak - Mimic - (Will-O-Wisp relearn)
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/302.png)**#302★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Sableye (Maple) @ Sablenite _(Not attached)_**
 
 EVs: 252 HP / 252 Def / 4 SpD Ability: Prankster Level: 100 Shiny: Yes Bold Nature - Will-O-Wisp - Recover - Calm Mind - Snarl
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/303.png)**#303★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Mawile @ Mawilite _(Not attached)_**
 
 @ Metal Coat EVs: 252 HP / 252 Atk / 4 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature - Play Rough - Sucker Punch - Swords Dance - Knock Off
 
-
-
-
-
-
-
-
-
 [![Pokémon](http://www.serebii.net/Shiny/SM/350.png)](#)**#350 ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Milotic (F) @ Adrenaline Orb**
 
 EVs: 252 HP / 76 Def / 172 SpA / 4 SpD / 4 Spe Ability: Competitive Level: 100 Shiny: Yes Calm Nature - Scald - Ice Beam - Recover - Protect
-
-
-
-
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/373.png)**#373★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Salamence @ Salamencite _(Not attached)_**
 
@@ -319,8 +237,6 @@ EVs: 44 HP / 252 Atk / 212 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant
 ![Pokémon](http://www.serebii.net/Shiny/SM/376.png)**#376★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Metagross @ Metagrossite_(Not attached)_**
 
 @ Salac Berry EVs: 252 Atk / 4 Def / 252 Spe Ability: Clear Body Level: 100 Shiny: Yes Jolly Nature - Ice Punch - Thunder Punch - Stealth Rock - Bullet Punch
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/377.png)**#377★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Regirock @ Leftovers**
 
@@ -354,19 +270,13 @@ EVs: 160 Atk / 152 SpD / 196 Spe Ability: Drought Level: 100 Shiny: Yes Jolly Na
 
 EVs: 252 Atk / 4 SpA / 252 Spe Ability: Air Lock Level: 100 Shiny: Yes Naive Nature - Dragon Ascent - Draco Meteor - Extreme Speed - Earthquake
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/389.png)**#389★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Torterra (Chukwa) @ Leftovers**
 
 EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/392.png)**#392★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Infernape (Pansear) @ Life Orb**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Iron Fist Level: 100 Shiny: Yes Jolly Nature - Close Combat - U-turn - Flare Blitz - Thunder Punch
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/395.png)**#395★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Empoleon (Happy Feet) @ Leftovers**
 
@@ -380,51 +290,21 @@ EVs: 252 Atk / 4 Def / 252 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 12 HP / 248 SpA / 248 Spe Ability: Technician Level: 100 Shiny: Yes Modest Nature - Sludge Bomb - Giga Drain - Extrasensory - Hidden Power [Fire]
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/416.png)**#416★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Vespiquen @ Life Orb**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Timid Nature - Tailwind - Air Slash - Destiny Bond - Bug Buzz
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/423-e.png)**#423★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Gastrodon-East @ Leftovers**
 
 EVs: 252 HP / 244 Def / 12 Spe Ability: Storm Drain Level: 100 Shiny: Yes Bold Nature - Earthquake - Infestation - Recover - Toxic
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/467.png)**#467★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Magmortar @ Assault Vest**
 
 IVs: 30 Atk / 30 SpA EVs: 64 HP / 252 SpA / 192 SpeAbility: Vital Spirit Level: 100 Shiny: Yes Modest Nature - Fire Blast - Thunderbolt - Hidden Power [Grass] - Flame Charge
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/485.png)**#485★ ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Heatran @ Life Orb**
 
 EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flash Fire Level: 100 Shiny: Yes Timid Nature - Magma Storm - Earth Power - Solar Beam - Stealth Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/486.png)**#486★ ![](http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif) Regigigas @ Leftovers**
 
@@ -462,67 +342,41 @@ EVs: 252 HP / 252 Def / 4 SpD Ability: Levitate Level: 100 Shiny: Yes Bold Natur
 
 EVs: 252 HP / 252 Def / 4 SpD Ability: Levitate Level: 100 Shiny: Yes Relaxed Nature - Psychic - Trick Room - Ice Beam - Helping Hand
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/497.png)**#497★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Serperior (Slither.io) @ Leftovers**
 
 IVs: 30 Atk / 30 Def EVs: 56 HP / 200 SpA / 252 Spe Ability: Contrary Level: 100 Shiny: Yes Timid Nature - Leaf Storm - Hidden Power [Ice] - Giga Drain - Knock Off
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/500.png)**#500★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Emboar (Snort) @ Leftovers**
 
 EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/503.png)**#503★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Samurott (Poseidon) @ Leftovers**
 
 EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/526.png)**#526★ ![](http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif) Gigalith @ Leftovers**
 
 EVs: 252 HP / 252 Atk / 4 Def Ability: Sturdy Level: 100 Shiny: Yes Adamant Nature - Stealth Rock - Stone Edge - Superpower - Toxic
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/530.png)**#530★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Excadrill @ Life Orb**
 
 EVs: 4 HP / 252 Atk / 252 Spe Ability: Sand Rush Level: 100 Shiny: Yes Jolly Nature - Earthquake - Rapid Spin - Iron Head - Stealth Rock
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/531.png)**#531★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Audino @ Leftovers**
 
 EVs: 252 Atk / 6 HP / 252 Spe Ability: Regenerator Level: 100 Shiny: Yes Bold Nature - Trick Room - Flamethrower - Safeguard - Entrainment
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/573.png)**#573★ ![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Cinccino @ King’s Rock**
 
 EVs: 6 HP / 252 Atk / 252 SpD Ability: Skill Link Level: 100 Shiny: Yes Jolly Nature - Tail Slap - Bullet Seed - Rock Blast - Protect
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/591.png)**#591★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Amoonguss @ Black Sludge**
 
 EVs: 200 HP / 108 Def / 200 SpD Ability: Effect Spore Level: 100 Shiny: Yes Bold Nature - Toxic - Sludge Bomb - Giga Drain - Spore
 
-
-
-
-
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/615.png)**#615★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Cryogonal @ Leftovers**
 
 IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe EVs: 4 Def / 252 SpA / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Timid Nature - Freeze-Dry - Rapid Spin - Recover - Hidden Power [Fighting]
-
-
 
 [![Pokémon](http://www.serebii.net/Shiny/SM/632.png)](#)**#632★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Durant (F) @ Life Orb**
 
@@ -532,55 +386,13 @@ EVs: 252 Atk / 4 Def / 252 Spe Ability: Hustle Level: 100 Shiny: Yes Jolly Natur
 
 EVs: 252 SpA / 4 SpD / 252 Spe Ability: Levitate Level: 100 Shiny: Yes Timid Nature - Dark Pulse - Draco Meteor - Flash Cannon - Fire Blast
 
-
-
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/637.png)**#638★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Volcarona @ Focus Sash**
 
 EVs: 252 SpA / 4 SpD / 252 Spe Ability: Flame Body Level: 100 Shiny: Yes Timid Nature - Quiver Dance - Fiery Dance - Bug Buzz - Giga Drain
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/638.png)**#638★ ![](http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif) Cobalion @ Shuca Berry**
 
 EVs: 4 HP / 252 Atk / 252 Spe Ability: Justified Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Close Combat - Volt Switch - Taunt
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/639.png)**#639★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Terrakion @ Assault Vest**
 
@@ -618,69 +430,37 @@ EVs: 252 SpA / 4 SpD / 252 Spe Ability: Prankster Level: 100 Shiny: Yes Timid Na
 
 IVs: 0 Spe EVs: 252 HP / 252 SpA Ability: Stance Change Level: 100 Shiny: Yes Quiet Nature - Shadow Sneak - King’s Shield - Shadow Ball - Sacred Sword
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/652.png)**#652★ ![](http://orig11.deviantart.net/ab12/f/2013/179/7/b/7b26de2ae2a90862cda5c1140d896966-d4zcx2h.gif) Chesnaught (Spike) @ Leftovers**
 
 EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/655.png)**#655★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Delphox (Furry Love) @ Leftovers**
 
 EVs: 252 HP / 126 Def / 126 SpD Ability: Shell Armor Level: 100 Shiny: Yes Careful Nature - Stealth Rock - Seed Bomb - Earthquake - Leech Seed
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/658.png)**#658★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Greninja (Slick) @ Focus Sash**
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 Atk / 4 Def / 252 Spe Ability: Protean Level: 100 Shiny: Yes Jolly Nature - Toxic Spikes - Spikes - Taunt - Shadow Sneak
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/658.png)**#658★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Greninja (Hypnotoad) @ Life Orb**
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 4 Atk / 252 SpA / 252 Spe Ability: Protean Level: 100 Shiny: Yes Naive Nature - Ice Beam - Gunk Shot - Extrasensory - Hidden Power [Fire]
 
-
-
 ![Pokémon](http://www.serebii.net/Shiny/XY/663.png)**#658★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Talonflame @ Leftovers**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Gale Wings Level: 100 Shiny: Yes Adamant Nature - Acrobatics - Swords Dance - Roost - Will-O-Wisp
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/701.png)**#701★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Hawlucha @ Sitrus Berry**
 
 EVs: 12 HP / 244 Atk / 252 Spe Ability: Unburden Level: 100 Shiny: Yes Jolly Nature - Substitute - Swords Dance - Acrobatics - High Jump Kick
 
-[![Pokémon](http://www.serebii.net/Shiny/SM/707.png)](#)**#707★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Klefki (F) @ Leftovers**
+![Pokémon](http://www.serebii.net/Shiny/SM/707.png)](#)**#707★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Klefki (F) @ Leftovers**
 
 EVs: 252 HP / 4 Atk / 252 SpD Ability: Prankster Level: 100 Shiny: Yes Careful Nature - Spikes - Thunder Wave - Toxic - Play Rough
 
 ![Pokémon](http://www.serebii.net/Shiny/XY/713.png)**#713★ ![](http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif) Aval ugg @ Leftovers**
 
 EVs: 248 HP / 8 Def / 252 SpD Ability: Sturdy Level: 100 Shiny: Yes Careful Nature - Rapid Spin - Recover - Avalanche - Earthquake
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/716.png)**#716★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Xerneas @ Power Herb**
 
@@ -694,65 +474,25 @@ EVs: 4 Atk / 252 SpA / 252 Spe Ability: Dark Aura Level: 100 Shiny: Yes Rash Nat
 
 EVs: 6 HP / 252 Atk / 252 Spe Ability: Aura Break Level: 100 Adamant Nature - Land’s Wrath - Extreme Speed - Glare - Outrage
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/724.png)**#724★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Decidueye (Emowl) @ Leftovers**
 
 IVs: 8 Spe EVs: 252 HP / 244 Def / 12 SpD Ability: Overgrow Level: 100 Shiny: Yes Relaxed Nature - Roost - Substitute - Swords Dance - Baton Pass
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/727.png)**#727★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Incineroar (Fat Cat) @ Expert Belt**
 
 IVs: 30 Atk / 30 SpA EVs: 88 HP / 252 Atk / 168 Spe Ability: Blaze Level: 100 Shiny: Yes Adamant Nature - Flare Blitz - U-turn - Darkest Lariat - Cross Chop
 
-
-
-
-
 ![Pokémon](http://www.serebii.net/Shiny/SM/730.png)**#730★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Primarina (ClownFiesta) @ Choice Specs**
 
 IVs: 30 Atk / 30 SpA / 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Torrent Level: 100 Shiny: Yes Timid Nature - Hydro Pump - Moonblast - Psychic - Energy Ball
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/745-m.png)**#745★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Lycanroc-M (Team Edward) @ Rockium Z _(Not attached)_**
 
 @ Lucky Egg EVs: 252 HP / 252 Atk Ability: No Guard Level: 100 Shiny: Yes Adamant Nature - Stone Edge - Brick Break - Swords Dance - Rock Polish
 
-
-
-
-
 [![Pokémon](http://www.serebii.net/Shiny/SM/748.png)](#)**#748★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Toxapex (F) @ Black Sludge**
 
 EVs: 252 HP / 232 Def / 24 SpD Ability: Regenerator Level: 100 Shiny: Yes Bold Nature - Scald - Recover - Toxic - Haze
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/758.png)**#758★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Salazzle (Mia Khalifa) @ Black Sludge**
 
@@ -770,13 +510,9 @@ EVs: 252 Atk / 4 Def / 252 Spe Ability: RKS System Level: 100 Shiny: Yes Careful
 
 EVs: 252 Atk / 4 Def / 252 Spe Ability: Shields Down Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Stone Edge - Explosion - U-turn
 
-
-
 ![Pokémon](http://www.serebii.net/sunmoon/pokemon/776.png)**#776★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Turtonator (F) @ Choice Specs**
 
 IVs: 0 Atk EVs: 252 HP / 252 SpA / 4 SpD Ability: Shell Armor Level: 100 Shiny: Yes Modest Nature - Overheat - Focus Blast - Flash Cannon - Stone Edge
-
-
 
 ![Pokémon](http://www.serebii.net/sunmoon/pokemon/778.png)**#778★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Mimikyu @ Focus Sash**
 
@@ -801,8 +537,6 @@ EVs: 124 HP / 132 Def / 252 SpA Ability: Grassy Surge Level: 100 Adamant Nature 
 ![Pokémon](http://www.serebii.net/sunmoon/pokemon/788.png)**#788 ![](http://orig01.deviantart.net/ce17/f/2013/179/b/6/b65d54413d33b535ac6282a3d5265889-d4vy6sr.gif) Tapu Fini @ Gold Bottle Cap**
 
 IVs: 0 Atk EVs: 12 HP / 4 Def / 252 SpA / 240 Spe Ability: Misty Surge Level: 100 Modest Nature - Moonblast - Surf - Ice Beam - Grass Knot
-
-
 
 ![Pokémon](http://www.serebii.net/sunmoon/pokemon/793.png)**#793 ![](http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif) Nihilego @ Life Orb**
 
@@ -835,10 +569,6 @@ IVs: 0 Spe EVs: 252 HP / 8 Atk / 124 Def / 124 SpD Ability: Beast Boost Level: 1
 ![Pokémon](http://www.serebii.net/sunmoon/pokemon/800.png)**#800 ![](http://orig02.deviantart.net/11a9/f/2013/179/a/7/a7d01205298572aa48d81ad116c1db48-d5260n6.gif) Necrozma @ Life Orb**
 
 EVs: 16 Atk / 252 SpA / 240 Spe Ability: Prism Armor Level: 100 Naive Nature - Stealth Rock - Psychic - X-Scissor - Earthquake
-
-
-
-
 
 
 
