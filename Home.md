@@ -104,6 +104,7 @@ Calm Nature
 - Extreme Speed
 
 [![Pokémon](http://www.serebii.net/sunmoon/pokemon/059.png)](#)**#059 ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) 윈디 (Arcanine) (M)**
+
 EVs: 252 SpA
 Ability: Intimidate
 Level: 100
