@@ -318,7 +318,7 @@ EVs: 4 HP / 2 Def / 252 SpA / 252 Spe Ability: Pressure Level: 100 Shiny: Yes Ti
 - Sunny Day 
 - Safeguard
 
-![Pokémon](http://www.serebii.net/Shiny/XY/149.png)**#149★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Dragonite @ Electrium Z _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/149.png)**#149★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Dragonite @ Electrium Z** _(Not attached)_**
 
 EVs: 252 Atk / 4 Def / 252 Spe Ability: Multiscale Level: 100 Shiny: Yes Jolly Nature 
 - Dragon Claw 
@@ -334,7 +334,7 @@ IVs: 30 Atk / 30 Def / 30 SpA [HP Water] EVs: 4 Def / 252 SpA / 252 Spe Ability:
 - Thunder 
 - Calm Mind
 
-![Pokémon](http://www.serebii.net/Shiny/XY/150.png)**#150****![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Mewtwo @ Mewtwonite X _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/150.png)**#150****![](http://orig00.deviantart.net/9db9/f/2013/179/6/4/64bd76f56cc9d508979bfbfa8b5e13f3-d4yay0g.gif) Mewtwo @ Mewtwonite X** _(Not attached)_
 
 EVs: 112 Atk / 144 Def / 252 Spe Ability: Pressure Level: 100 Jolly Nature 
 - Drain Punch 
@@ -476,7 +476,7 @@ IVs: 30 Atk / 30 Def EVs: 252 HP / 252 Atk Ability: Damp Level: 100 Shiny: Yes A
 - Waterfall 
 - Sludge
 
-![Pokémon](http://www.serebii.net/Shiny/SM/260.png)**#260★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Gardevoir (F) @ Gardevoirite _(Not Attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/260.png)**#260★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Gardevoir (F) @ Gardevoirite** _(Not Attached)_
 
 @ Choice Scarf
 EVs: 252 SpA / 4 SpD / 252 Spe
@@ -505,7 +505,7 @@ EVs: 252 Atk / 4 SpD / 252 Spe Ability: Wonder Guard Level: 99 Shiny: Yes Lonely
 - Shadow Sneak 
 - Mimic 
 
-![Pokémon](http://www.serebii.net/Shiny/XY/302.png)**#302★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Sableye (Maple) @ Sablenite _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/302.png)**#302★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Sableye (Maple) @ Sablenite** _(Not attached)_
 
 EVs: 252 HP / 252 Def / 4 SpD Ability: Prankster Level: 100 Shiny: Yes Bold Nature 
 - Will-O-Wisp 
@@ -513,7 +513,7 @@ EVs: 252 HP / 252 Def / 4 SpD Ability: Prankster Level: 100 Shiny: Yes Bold Natu
 - Calm Mind 
 - Snarl
 
-![Pokémon](http://www.serebii.net/Shiny/XY/303.png)**#303★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Mawile @ Mawilite _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/303.png)**#303★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Mawile @ Mawilite** _(Not attached)_
 
 @ Metal Coat EVs: 252 HP / 252 Atk / 4 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature 
 - Play Rough 
@@ -541,7 +541,7 @@ EVs: 252 HP / 76 Def / 172 SpA / 4 SpD / 4 Spe Ability: Competitive Level: 100 S
 - Recover 
 - Protect
 
-![Pokémon](http://www.serebii.net/Shiny/SM/373.png)**#373★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Salamence @ Salamencite _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/373.png)**#373★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Salamence @ Salamencite** _(Not attached)_
 
 EVs: 44 HP / 252 Atk / 212 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant Nature 
 - Double-Edge 
@@ -549,7 +549,7 @@ EVs: 44 HP / 252 Atk / 212 Spe Ability: Intimidate Level: 100 Shiny: Yes Adamant
 - Roost 
 - Earthquake
 
-![Pokémon](http://www.serebii.net/Shiny/SM/376.png)**#376★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Metagross @ Metagrossite_(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/376.png)**#376★ ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Metagross @ Metagrossite** _(Not attached)_
 
 @ Salac Berry EVs: 252 Atk / 4 Def / 252 Spe Ability: Clear Body Level: 100 Shiny: Yes Jolly Nature 
 - Ice Punch 
@@ -597,7 +597,7 @@ IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 SpA / 4 SpD / 252 Spe Ability: Levitate L
 - Hidden Power [Fire] 
 - Defog
 
-![Pokémon](http://www.serebii.net/Shiny/SM/382.png)**#382★ ![](http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif) Kyogre @ Blue Orb _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/382.png)**#382★ ![](http://orig12.deviantart.net/d1fd/f/2013/179/f/8/f82caa2b19d16532a38a27e3187bcdfb-d4thqsz.gif) Kyogre @ Blue Orb** _(Not attached)_
 
 EVs: 180 HP / 252 SpA / 76 Spe Ability: Drizzle Level: 100 Shiny: Yes Modest Nature 
 - Hydro Pump 
@@ -606,7 +606,7 @@ EVs: 180 HP / 252 SpA / 76 Spe Ability: Drizzle Level: 100 Shiny: Yes Modest Nat
 - Thunder 
 - (Origin Pulse relearn)
 
-![Pokémon](http://www.serebii.net/Shiny/SM/383.png)**#383★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Groudon @ Red Orb _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/383.png)**#383★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Groudon @ Red Orb** _(Not attached)_
 
 EVs: 160 Atk / 152 SpD / 196 Spe Ability: Drought Level: 100 Shiny: Yes Jolly Nature - Stealth Rock - Swords Dance - Solar Beam - Stone Edge - (Precipice Blades relearn)
 
@@ -682,7 +682,7 @@ EVs: 252 HP / 244 Def / 12 Spe Ability: Storm Drain Level: 100 Shiny: Yes Bold N
 - Recover 
 - Toxic
 
-![Pokémon](http://www.serebii.net/Shiny/XY/445.png)**#445★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Garchomp (F) @ Firium Z _(Not Attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/445.png)**#445★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Garchomp (F) @ Firium Z** _(Not Attached)_
 
 @ Heavy Ball
 EVs: 4 HP / 252 Atk / 252 Spe
@@ -715,7 +715,7 @@ Timid Nature
 - Giga Drain
 - U-turn
 
-![Pokémon](http://www.serebii.net/Shiny/XY/469.png)**#469★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Gallade @ Galladite _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/XY/469.png)**#469★ ![](http://orig06.deviantart.net/f9e3/f/2012/142/f/1/free_dream_ball_icon_by_sugarislife28-d50q2ka.gif) Gallade @ Galladite** _(Not attached)_
 
 @ Moon Ball 
 EVs: 4 HP / 252 Atk / 252 Spe
@@ -1132,7 +1132,7 @@ IVs: 30 Atk / 30 SpA / 30 Spe EVs: 4 HP / 252 SpA / 252 Spe Ability: Torrent Lev
  - Psychic
  - Energy Ball
 
-![Pokémon](http://www.serebii.net/Shiny/SM/745-m.png)**#745★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Lycanroc-M (Team Edward) @ Rockium Z _(Not attached)_**
+![Pokémon](http://www.serebii.net/Shiny/SM/745-m.png)**#745★ ![](http://orig09.deviantart.net/fbc6/f/2013/179/6/7/676d4bcd71810745b914aa053e51fb7b-d4sfyhz.gif) Lycanroc-M (Team Edward) @ Rockium Z** _(Not attached)_
 
 @ Lucky Egg EVs: 252 HP / 252 Atk Ability: No Guard Level: 100 Shiny: Yes Adamant Nature
  - Stone Edge
