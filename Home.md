@@ -1061,7 +1061,7 @@ EVs: 252 Atk / 4 SpD / 252 Spe Ability: Gale Wings Level: 100 Shiny: Yes Adamant
  - Roost
  - Will-O-Wisp
 
-![Pokémon](http://www.serebii.net/Shiny/XY/693.png)**#693★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Clawitzer @ Life Orb**
+![Pokémon](http://www.serebii.net/Shiny/XY/693.png)**#693★ ![](http://orig12.deviantart.net/fe1b/f/2013/179/e/0/e0c0cdd7111668372f6d97e675e5e02e-d4sg5gm.gif) Clawitzer @ Life Orb**
 
 Ability: Mega Launcher
 EVs: 252 SpA / 4 SpD / 252 Spe
