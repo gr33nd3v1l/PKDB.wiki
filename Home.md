@@ -6,27 +6,87 @@
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/003.png)**#003★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Venusaur (Thickums) @ Leftovers**
 
-IVs: 30 Atk / 30 SpA / 30 Spe EVs: 252 Atk / 4 SpD / 252 Spe Ability: Chlorophyll Level: 100 Shiny: Yes Modest Nature - Giga Drain - Sludge Bomb - Hidden Power [Fire] - Synthesis
+IVs: 30 Atk / 30 SpA / 30 Spe 
+EVs: 252 Atk / 4 SpD / 252 Spe 
+Ability: Chlorophyll 
+Level: 100 
+Shiny: Yes 
+Modest Nature 
+- Giga Drain 
+- Sludge Bomb 
+- Hidden Power [Fire] 
+- Synthesis
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/006.png)**#006★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Charizard (Bahamut) @ Charizardite Y** _(Not attached)_
 
-EVs: 252 SpA / 4 SpD / 252 Spe Ability: Solar Power Level: 100 Shiny: Yes Modest Nature - Fire Blast - Solar Beam - Focus Blast - Roost
+EVs: 252 SpA / 4 SpD / 252 Spe 
+Ability: Solar Power 
+Level: 100 
+Shiny: Yes 
+Modest Nature 
+- Fire Blast 
+- Solar Beam 
+- Focus Blast 
+- Roost
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/009.png)**#009★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Blastoise (Slim Shady) @ Life Orb**
 
-EVs: 252 HP / 4 Def / 252 SpA Ability: Rain Dish Level: 100 Shiny: Yes Modest Nature - Water Pulse - Aura Sphere - Ice Beam - Aqua Jet
+EVs: 252 HP / 4 Def / 252 SpA 
+Ability: Rain Dish 
+Level: 100 
+Shiny: Yes 
+Modest Nature 
+- Water Pulse 
+- Aura Sphere 
+- Ice Beam 
+- Aqua Jet
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/015.png)**#015★ ![](http://orig11.deviantart.net/0a5d/f/2013/179/9/3/934597d6d82f73b362fcc21060b9b4da-d4vxecd.gif) Beedrill @ Beedrillite** _(Not attached)_
 
-@ Choice Scarf EVs: 228 Atk / 36 Def / 244 Spe Ability: Swarm Level: 100 Shiny: Yes Jolly Nature - U-turn - Poison Jab - Protect - Drill Run
+@ Choice Scarf 
+EVs: 228 Atk / 36 Def / 244 Spe 
+Ability: Swarm 
+Level: 100 
+Shiny: Yes 
+Jolly Nature 
+- U-turn 
+- Poison Jab 
+- Protect 
+- Drill Run
 
 [![Pokémon](http://www.serebii.net/sunmoon/pokemon/059.png)](#)**#059 ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) Arcanine (윈디) (M) @ Aguav Berry**
 
-EVs: 244 HP / 188 Def / 76 SpD Ability: Intimidate Level: 100 Calm Nature - Flare Blitz - Thunder Fang - Crunch - Extreme Speed
+EVs: 244 HP / 188 Def / 76 SpD 
+Ability: Intimidate 
+Level: 100 
+Calm Nature 
+- Flare Blitz 
+- Thunder Fang 
+- Crunch 
+- Extreme Speed
+
+[![Pokémon](http://www.serebii.net/sunmoon/pokemon/059.png)](#)**#059 ![](http://orig07.deviantart.net/6e9e/f/2013/179/6/b/6ba4645cb16cd2e97f81b41676bec184-d509ikv.gif) 윈디 (Arcanine) (M)**
+EVs: 252 SpA
+Ability: Intimidate
+Level: 100
+Shiny: Yes
+Timid Nature
+- Burn Up
+- Solar Beam
+- Fire Blast
+- Toxic
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/038-a.png)**#038★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Ninetales-A (Kitsune) @ Focus Sash**
 
-EVs: 252 SpA / 252 SpD / 4 Spe Ability: Snow Cloak Level: 100 Shiny: Yes Timid Nature - Blizzard - Aurora Veil - Moonblast - Freeze-Dry
+EVs: 252 SpA / 252 SpD / 4 Spe 
+Ability: Snow Cloak 
+Level: 100 
+Shiny: Yes 
+Timid Nature 
+- Blizzard 
+- Aurora Veil 
+- Moonblast 
+- Freeze-Dry
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/062.png)**#062★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Poliwrath @ Leftovers**
 
