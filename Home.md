@@ -1053,13 +1053,23 @@ IVs: 30 Atk / 30 SpA / 30 Spe EVs: 4 Atk / 252 SpA / 252 Spe Ability: Protean Le
  - Extrasensory
  - Hidden Power [Fire]
 
-![Pokémon](http://www.serebii.net/Shiny/XY/663.png)**#658★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Talonflame @ Leftovers**
+![Pokémon](http://www.serebii.net/Shiny/XY/663.png)**#663★ ![](http://orig11.deviantart.net/2a2a/f/2013/179/0/3/034b9b6e4b3a8bd6e90fbd62cc039609-d4yidld.gif) Talonflame @ Leftovers**
 
 EVs: 252 Atk / 4 SpD / 252 Spe Ability: Gale Wings Level: 100 Shiny: Yes Adamant Nature
  - Acrobatics
  - Swords Dance
  - Roost
  - Will-O-Wisp
+
+![Pokémon](http://www.serebii.net/Shiny/XY/693.png)**#693★ ![](http://orig04.deviantart.net/de8c/f/2013/179/a/6/a6b3c92946f26806e83dabedda372a59-d4yenka.gif) Clawitzer @ Life Orb**
+
+Ability: Mega Launcher
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+- Scald
+- Ice Beam
+- Dark Pulse
+- Aura Sphere
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/701.png)**#701★ ![](http://orig12.deviantart.net/99de/f/2013/179/d/0/d0a253b8c79ceb6743e255e6e736cf5a-d4xr8q9.gif) Hawlucha @ Sitrus Berry**
 
