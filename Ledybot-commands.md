@@ -8,7 +8,7 @@ ____
 
 !pokemon
 
-    Lists the Pokémon currently being given away, as well the corresponding Pokémon that must be deposited in the GTS
+    Lists the Pokémon currently being given away, and the Pokémon that must be deposited in the GTS
 
 !details
 
