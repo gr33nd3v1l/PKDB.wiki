@@ -1,4 +1,4 @@
-# Ranks can be seen here, [rewards below](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-%26-Rewards/_edit#rewards):
+# Ranks can be seen here, [rewards below](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-&-Rewards#rewards):
 
 ![](http://i.imgur.com/nQvwjli.png)
 
