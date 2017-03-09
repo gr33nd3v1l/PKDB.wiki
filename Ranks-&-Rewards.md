@@ -1,6 +1,6 @@
 # Ranks can be seen here, [rewards below](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-&-Rewards#rewards):
 
-![](http://i.imgur.com/nQvwjli.png)
+![](http://i.imgur.com/yKIa9X5.png)
 
 # Rewards
 
