@@ -24,7 +24,7 @@ You can choose up to 10 Custom pokémon, but I reserve to make small adjustments
 
 **19999** - Event pokémon
 
-You can pick any of the [event pokémon](https://github.com/gr33nd3v1l/PKDB/tree/master/EVENTS) or pick one from the premade box ![](http://i.imgur.com/FlagADR.png) to be Link Traded to you
+You can pick any of the [event pokémon](https://github.com/gr33nd3v1l/PKDB/tree/master/EVENTS) or pick a few from the premade box ![](http://i.imgur.com/FlagADR.png) to be Link Traded to you
 
 ### **!redeempostcard** 
 
