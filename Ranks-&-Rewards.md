@@ -4,29 +4,39 @@
 
 # Rewards
 
-### **!redeempokemon** 2500 - Custom pokémon
+### **!redeempokemon** 
+
+**2500 **- Custom pokémon
 
 You can redeem a pokémon of your choosing to be traded over GTS
 
 You can choose: Language, Shiny, Lvl, Gender, Ability, Nature, Caught location, Ball caught in, Met location, Attacks, IV\EV
 
-### **!redeemday** 12500 - Custom day
+### **!redeemday** 
+
+**12500 **- Custom day
 
 I will host an entire day dedicated to the pokémon _(plural)_ of your choosing.
 
 You can choose up to 10 Custom pokémon, but I reserve to make small adjustments to them if they ease trading.
 
-### **!redeemevent** 19999 - Event pokémon
+### **!redeemevent** 
+
+**19999 **- Event pokémon
 
 You can pick any of the [event pokémon](https://github.com/gr33nd3v1l/PKDB/tree/master/EVENTS) or pick one from the premade box ![](http://i.imgur.com/FlagADR.png) to be Link Traded to you
 
-### **!redeempostcard** 51234 - Personalized postcard
+### **!redeempostcard** 
+
+**51234 **- Personalized postcard
 
 I will send you a postcard that may or may not (it will) contain a dick in any shape or form
 
 PM your address to **gr33nd3v1l **or **ledybot** after redeeming, or include it in your redeem command if you want everyone to see it :)
 
-### **!redeempresent** 123456 - A lovely present
+### **!redeempresent** 
+
+**123456 **- A lovely present
 
 I will send you a gift of my choosing
 
