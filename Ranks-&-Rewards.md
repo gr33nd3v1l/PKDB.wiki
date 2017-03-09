@@ -4,6 +4,10 @@
 
 # Rewards
 
+### !redeemX
+
+**cost in spots (my currency)** - description
+
 ### **!redeempokemon** 
 
 **2500** - Custom pokémon
