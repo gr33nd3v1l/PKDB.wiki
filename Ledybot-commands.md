@@ -6,9 +6,13 @@ ____
 
     Basic details about how to participate
 
+!pokemon
+
+    Lists the Pokémon currently being given away, as well the corresponding Pokémon that must be deposited in the GTS in order to participate in said giveaway
+
 !details
 
-    Details about specific pokémon. Leads to Project timeline, and in turn to Wiki
+    Details about specific Pokémon. Leads to Project timeline, and in turn to Wiki
 
 !leaderboard
 
