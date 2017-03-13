@@ -4,7 +4,7 @@
 
 # Rewards
 
-### !redeemX
+### !redeemX [your input here; e.g. Toxapex with Toxic]
 
 **cost in spots (my currency)** - description
 
