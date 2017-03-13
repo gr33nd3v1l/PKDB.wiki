@@ -4,7 +4,9 @@
 
 ### [FOR LEDYBOT REWARDS GO HERE](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-&-Rewards)
 
-**Giveaway list:** 
+WE NOW USE PROJECT TIMELINE FOR SPECIFIC POKEMON DETAILS!
+
+**OLD\DEPRECATED Giveaway list:** 
 
 ![Pokémon](http://www.serebii.net/Shiny/SM/003.png)**#003★ ![](http://orig14.deviantart.net/23a9/f/2013/179/7/a/7acbb7e69d5d0a4787748b1965e24cd0-d4yblby.gif) Venusaur (Thickums) @ Leftovers**
 
