@@ -46,7 +46,7 @@ _!redeemevent Shiny Darkrai_
 
 I will send you a postcard that may or may not (it will) contain a dick in any shape or form
 
-PM your address to **gr33nd3v1l **or **ledybot** after redeeming, or include it in your redeem command if you want everyone to see it :)
+PM your address to **gr33nd3v1l** or **ledybot** after redeeming, or include it in your redeem command if you want everyone to see it :)
 
 _!redeempostcard I will pm you the details, ledybot!_
 
