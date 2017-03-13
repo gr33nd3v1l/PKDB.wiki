@@ -16,6 +16,8 @@ You can redeem a pokémon of your choosing to be traded over GTS
 
 You can choose: Language, Shiny, Lvl, Gender, Ability, Nature, Caught location, Ball caught in, Met location, Attacks, IV\EV
 
+_!redeempokemon Toxapex (M) @ Black Sludge EVs: 252 HP / 232 Def / 24 SpD Ability: RegeneratorLevel: 100 Shiny: Yes Bold Nature - Scald - Recover - Toxic - Baneful Bunker_
+
 ### **!redeemday** 
 
 **12500** - Custom day
@@ -23,6 +25,10 @@ You can choose: Language, Shiny, Lvl, Gender, Ability, Nature, Caught location, 
 I will host an entire day dedicated to the pokémon _(plural)_ of your choosing.
 
 You can choose up to 10 Custom pokémon, but I reserve to make small adjustments to them if they ease trading.
+
+When redeeming pokéday, make sure you open a thread on github with the details;
+
+_!redeemday https://github.com/gr33nd3v1l/PKDB/issues/16_ 
 
 ### **!redeemevent** 
 
@@ -32,6 +38,8 @@ You can pick any of the [event pokémon](https://github.com/gr33nd3v1l/PKDB/tree
 
 Keldeo is holding Mawilite, but you can choose any item you want.
 
+_!redeemevent Shiny Darkrai_
+
 ### **!redeempostcard** 
 
 **51234** - Personalized postcard
@@ -39,6 +47,8 @@ Keldeo is holding Mawilite, but you can choose any item you want.
 I will send you a postcard that may or may not (it will) contain a dick in any shape or form
 
 PM your address to **gr33nd3v1l **or **ledybot** after redeeming, or include it in your redeem command if you want everyone to see it :)
+
+_!redeempostcard I will pm you the details, ledybot!_
 
 ### **!redeempresent** 
 
@@ -49,3 +59,5 @@ I will send you a gift of my choosing
 It will probably be a dildo
 
 Enjoy your dildo
+
+_!redeempresent I will pm you the details, ledybot!_
