@@ -8,6 +8,8 @@
 
 ![](http://i.imgur.com/zp4oFMq.png)
 
+Donors automatically get rank Gold. Ask to be promoted to next rank!
+
 # Ranks can be seen here, [rewards below](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-&-Rewards#rewards):
 
 ![](http://i.imgur.com/yKIa9X5.png)
