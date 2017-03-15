@@ -1,3 +1,13 @@
+# VIP Ranks:
+
+24 Hours watched: VIP Bronze
+
+72 Hours watched: VIP Silver
+
+123 Hours watched: VIP Gold
+
+![](http://i.imgur.com/zp4oFMq.png)
+
 # Ranks can be seen here, [rewards below](https://github.com/gr33nd3v1l/PKDB/wiki/Ranks-&-Rewards#rewards):
 
 ![](http://i.imgur.com/yKIa9X5.png)
