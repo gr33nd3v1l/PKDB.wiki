@@ -14,7 +14,7 @@
 
 ![](http://i.imgur.com/yKIa9X5.png)
 
-# Rewards
+# Rewards - after redeeming anything in chat, open an issue [here](https://github.com/gr33nd3v1l/PKDB/issues)
 
 ### !redeemX [your input here; e.g. Toxapex with Toxic]
 
